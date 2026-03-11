@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>曾韩 | 新能源材料与器件</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Microsoft YaHei", sans-serif;
+        }
+
+        body {
+            background: #0b1020;
+            color: #e0e0e0;
+            line-height: 1.7;
+        }
+
+        /* 导航 */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 18px 5%;
+            background: rgba(15,23,42,0.85);
+            backdrop-filter: blur(10px);
+            z-index: 999;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .nav-text {
+            font-size: 18px;
+            font-weight: 600;
+            color: #58d1ff;
+        }
+
+        /* 首屏渐变 */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 0 20px;
+            background: linear-gradient(135deg, #101a33 0%, #1a2345 50%, #223366 100%);
+            position: relative;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+            margin-bottom: 14px;
+            color: #fff;
+        }
+
+        .hero h1 span {
+            background: linear-gradient(90deg, #58d1ff, #7c7cff);
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .hero p {
+            font-size: 17px;
+            color: #b0b0c0;
+            max-width: 600px;
+            margin: 0 auto 28px;
+        }
+
+        .btn {
+            padding: 14px 32px;
+            background: linear-gradient(90deg, #42a5f5, #5c6bc0);
+            color: #fff;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(66,165,245,0.3);
+        }
+
+        /* 区块 */
+        .section {
+            padding: 70px 0;
+        }
+
+        .title {
+            font-size: 26px;
+            text-align: center;
+            margin-bottom: 36px;
+            color: #fff;
+        }
+
+        /* 技能标签 */
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        .tag {
+            background: rgba(66,165,245,0.12);
+            color: #58d1ff;
+            padding: 9px 18px;
+            border-radius: 20px;
+            font-size: 14px;
+            border: 1px solid rgba(66,165,245,0.3);
+        }
+
+        /* 卡片 */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #121a33;
+            padding: 26px;
+            border-radius: 16px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+            transition: 0.3s;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 28px rgba(66,165,245,0.15);
+        }
+
+        .card h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+
+        .card p {
+            font-size: 15px;
+            color: #b0b0c0;
+        }
+
+        /* 联系 */
+        .contact {
+            text-align: center;
+            padding: 50px 0;
+        }
+
+        .contact a {
+            color: #58d1ff;
+            margin: 0 16px;
+            font-size: 17px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.2s;
+        }
+
+        .contact a:hover {
+            color: #7c7cff;
+        }
+
+        footer {
+            text-align: center;
+            padding: 34px;
+            color: #777;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <div class="container">
+        <div class="nav-text">曾韩 | 个人主页</div>
+    </div>
+</nav>
+
+<section class="hero">
+    <div>
+        <h1>你好，我是 <span>曾韩</span></h1>
+        <p>三峡大学｜新能源材料与器件专业<br>材料实验 · Python · 电池模拟 · 数据分析</p>
+        <a href="#about" class="btn">查看我的简历信息</a>
+    </div>
+</section>
+
+<div class="container">
+    <section class="section" id="about">
+        <h2 class="title">个人简介</h2>
+        <p style="text-align:center; color:#b0b0c0; max-width:650px; margin:auto;">
+            三峡大学 2024级 新能源材料与器件专业本科生，学习踏实认真，热爱材料科学与新能源技术。
+            具备实验能力、数据处理、材料模拟与科研思维，可快速胜任材料/电池相关岗位。
+        </p>
+        <div class="tags" style="margin-top:28px;">
+            <span class="tag">新能源材料</span>
+            <span class="tag">锂离子电池</span>
+            <span class="tag">材料模拟</span>
+            <span class="tag">Python</span>
+            <span class="tag">数据分析</span>
+            <span class="tag">Git/GitHub</span>
+            <span class="tag">实验技能</span>
+            <span class="tag">文献阅读</span>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="title">专业能力</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>🔋 电池与材料</h3>
+                <p>掌握锂离子电池原理、电极材料、储能结构，熟悉新能源行业发展与应用方向。</p>
+            </div>
+            <div class="card">
+                <h3>💻 计算与模拟</h3>
+                <p>熟练使用 Python、pymatgen、ASE 进行材料结构分析、性能预测与计算模拟。</p>
+            </div>
+            <div class="card">
+                <h3>📊 数据与科研</h3>
+                <p>独立完成实验数据处理、可视化、报告整理，具备基础科研写作与文献阅读能力。</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="title">求职意向</h2>
+        <div style="text-align:center; color:#b0b0c0;">
+            <p>目标岗位：材料研发 / 电池工程师 / 测试工程师 / 实验助理</p>
+            <p style="margin-top:10px;">学习能力强｜态度踏实｜长期稳定发展</p>
+        </div>
+    </section>
+</div>
+
+<div class="contact">
+    <a href="https://github.com/zenghan226" target="_blank">GitHub</a>
+    <a href="mailto:205855660@qq.com">邮箱</a>
+</div>
+
+<footer>
+    © 2026 曾韩 · 三峡大学 | 炫酷主页由 GitHub Pages 搭建
+</footer>
+
+</body>
+</html>
